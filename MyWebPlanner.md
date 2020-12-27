@@ -19,6 +19,7 @@
     - 정보, 행사 공유
     - 로드맵 등
 5. 구글 캘린더, 프로젝트 관리 -> Jira, Youtrack, github 등 - 참고
+6. 히스토리
 
 ### 컴포넌트
 
@@ -32,3 +33,9 @@
     - Spring Framework -> Spring Boot Migration
     - kotlin
     - kotest
+    - user info - MySQL
+    - logging - mongoDB
+
+#### DBCP
+    - apache Commons DBCP
+    - Hikari
