@@ -22,6 +22,13 @@
 
 ### 컴포넌트
 
+#### 프록시
+    - nginx or apache
+
 #### 프론트엔드
+    - ???
 
 #### 백엔드
+    - Spring Framework -> Spring Boot Migration
+    - kotlin
+    - kotest
